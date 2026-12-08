@@ -13,7 +13,7 @@ Cada santo aparece em um card com sua imagem, a data da festa, os títulos e pat
 - **No computador:** ao passar o mouse sobre o card, a história dá lugar à oração.
 - **No celular e no tablet:** como não existe "passar o mouse" em telas touch, a história e a oração aparecem juntas, uma embaixo da outra.
 
-## 🙏 Santos apresentados
+## Santos apresentados
 
 - Santa Teresa d'Ávila
 - Santa Bárbara
